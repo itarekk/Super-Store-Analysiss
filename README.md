@@ -54,10 +54,13 @@ Want to improve this analysis? *Fork this repository* and enhance it with new in
 ---
 
  📧 Contact  
-👤 *Ashraf Fadlallah*  
-📩 [ashraf.fadlalllah@gmail.com](mailto:ashraf.fadlalllah@gmail.com)  
-🔗 [LinkedIn](https://www.linkedin.com/in/ashraf-fadlallah-b351542a4)  
+👤 *Tarek Mostafa Mohamed Abdelghany*  
+📩 [tarekk.mosttafa@gmail.com](mailto:tarekk.mosttafa@gmail.com)  
+📞 +20 102 348 1060  
+🔗 [LinkedIn](https://www.linkedin.com/in/tarek-mustafa-bi)  
+🐙 [GitHub](https://github.com/itarekk)  
 
 ---
 
 🔥 *Let's turn data into powerful insights!* 🚀
+
