@@ -1,5 +1,7 @@
 📊 Super Store Data Analysis  
 
+ 🌐 Live dashboard: https://app.powerbi.com/view?r=eyJrIjoiYWZhNDU4NGYtMGU4Yy00MGI3LWJlMWItNWE4OTViOTBhMDgxIiwidCI6IjJmOTRmZmFhLWE0NGUtNGZkNC1iNzIwLWQwMDRlYjY3YWE5NCJ9&pageName=7a178b024a3cede8696b  
+
  📌 Project Overview  
 This project analyzes *Super Store sales data* to uncover key insights about sales trends, customer behavior, and product performance. The analysis is conducted using *Power BI*, leveraging **interactive dashboards** to support data-driven decision-making.  
 
@@ -59,4 +61,3 @@ Want to improve this analysis? *Fork this repository* and enhance it with new in
 ---
 
 🔥 *Let's turn data into powerful insights!* 🚀
-
